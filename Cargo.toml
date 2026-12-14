@@ -1,0 +1,8 @@
+
+[package]
+name = "labyrinth-rust"
+version = "0.1.0"
+edition = "2024"
+description = "Rust implementation of the CSES Labyrinth problem (1193) using Breadth-First Search."
+
+[dependencies]
